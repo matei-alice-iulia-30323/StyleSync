@@ -1,3 +1,23 @@
 <Solution>
+  <Folder Name="/Data/" />
+  <Folder Name="/Models/" />
+  <Folder Name="/Models/Entities/" />
+  <Folder Name="/Models/Enums/" />
+  <Folder Name="/Repositories/" />
+  <Folder Name="/Resources/" />
+  <Folder Name="/Resources/Fonts/" />
+  <Folder Name="/Resources/Images/" />
+  <Folder Name="/Services/" />
+  <Folder Name="/Styles/" />
+  <Folder Name="/Styles/Colors/" />
+  <Folder Name="/Styles/Controls/" />
+  <Folder Name="/Styles/Mood/" />
+  <Folder Name="/Utilities/" />
+  <Folder Name="/Utilities/Converters/" />
+  <Folder Name="/ViewModels/" />
+  <Folder Name="/Views/" />
+  <Folder Name="/Views/Auth/" />
+  <Folder Name="/Views/Main/" />
+  <Folder Name="/Views/Modals/" />
   <Project Path="StyleSync/StyleSync.csproj" />
 </Solution>
