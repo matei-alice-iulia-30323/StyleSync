@@ -1,0 +1,29 @@
+﻿<Window x:Class="StyleSync.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="StyleSync Test" Height="450" Width="800"
+        Background="{DynamicResource WarmWhiteBrush}">
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+
+            <TextBlock Text="StyleSync" 
+                       FontSize="36" 
+                       Foreground="{StaticResource SoftBlackBrush}" 
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+            <Button Content="Test Alice Design" 
+                    Background="{StaticResource DustyPinkBrush}" 
+                    Foreground="White"
+                    Padding="20,10"
+                    FontSize="18">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+        </StackPanel>
+    </Grid>
+</Window>
